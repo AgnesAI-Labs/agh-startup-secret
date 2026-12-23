@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "agh-startup-secret",
+  "canonicalId": "npm:dsh-startup-secret@1.5.2",
+  "sourceDigest": "sha256:4f883a21175648debd274d2a51a736f7afa0c7730ba294ca17c91cbf6bd3db30",
+  "candidateDigest": "sha256:07d75673f8a1a552f06ae185c5e94c25818ce26bd59141584bb28f1b0dc7ea3f"
+}
